@@ -1,3 +1,4 @@
+# Approach
 # Frameworks & Methodologies
 [Nine Dimensions for Excellence in People Analytics - Jonathan Ferrar](https://www.myhrfuture.com/blog/2018/8/9/nine-dimensions-for-excellence-in-people-analytics)
 # Examples
@@ -17,3 +18,32 @@
 * General technical fluency
 * Project management skills
 * An entrepreneurial spirit
+
+# Application areas of People Analytics
+* Link TA to business outcomes
+* Tackle turnover problems
+* Strategically develop workforce plans
+* D&I
+* Enhance performance
+* Succession planning
+* Maximize your learning investment
+# Foundations
+* Accurate
+> Data Ownership/Data Stewardship
+
+> A Single Source of Truth
+
+> Quality Assurance of your Data
+
+* Actionable
+> Align with company goals
+
+> Executive Sponsorship
+
+> Make tangible recommendations
+* Accessible
+> Visual
+
+> Interactive
+
+> Real-time data access
